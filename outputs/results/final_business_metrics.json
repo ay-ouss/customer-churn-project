@@ -1,0 +1,8 @@
+{
+    "model_name": "Random Forest",
+    "optimal_threshold": 0.06,
+    "net_profit_test_set": 14514.38,
+    "roi_percentage": 22.86,
+    "psi_stability_score": 0.01492871451101464,
+    "currency": "$"
+}
